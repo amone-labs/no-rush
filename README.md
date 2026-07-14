@@ -1,8 +1,11 @@
-<p align="center">
-  <img src="icon.png" width="112" height="112" alt="No Rush" />
-</p>
-
 <h1 align="center">No Rush</h1>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="monkey-contour-dark.svg" />
+    <img src="monkey-contour-light.svg" width="240" alt="Hear-no-evil carved monkey, rendered as topographic contour lines — the No Rush mark" />
+  </picture>
+</p>
 
 <p align="center">A real place, on your desk.</p>
 
