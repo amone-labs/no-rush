@@ -2,8 +2,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="monkey-contour-dark.svg" />
-    <img src="monkey-contour-light.svg" width="240" alt="Hear-no-evil carved monkey, rendered as topographic contour lines — the No Rush mark" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/monkey-contour-dark.svg" />
+    <img src="assets/monkey-contour-light.svg" width="240" alt="Hear-no-evil carved monkey, rendered as topographic contour lines — the No Rush mark" />
   </picture>
 </p>
 
@@ -11,10 +11,10 @@
 
 ---
 
-No Rush plays the sound of a real place — a redwood forest, a black-sand coast,
-a lava forest at dawn — as a living, spatial ambience you can step into and keep
-running while you work. Or pick a state (Focus, Rest, Sleep, Meditation) and let
-the scene shape itself around it.
+No Rush plays pure sounds of nature, crafted into places — a redwood forest,
+a black-sand coast, a lava forest at dawn — that you can stay in while you
+work, rest, or sleep. Or pick a state (Focus, Rest, Sleep, Meditation) and
+the place shapes itself around it.
 
 It lives in your menubar and keeps playing in the background; close the window
 and the sound stays with you.
@@ -25,24 +25,13 @@ Always the latest build:
 
 | Platform | Download |
 | --- | --- |
-| **macOS** (Apple silicon) | [`no-rush_aarch64.dmg`](../../releases/latest/download/no-rush_aarch64.dmg) |
+| **macOS** (Intel & Apple silicon) | [`no-rush_universal.dmg`](../../releases/latest/download/no-rush_universal.dmg) |
 | **Windows** (64-bit) | [`no-rush_x64-setup.exe`](../../releases/latest/download/no-rush_x64-setup.exe) |
 | **Linux** (x86_64) | [`no-rush_amd64.AppImage`](../../releases/latest/download/no-rush_amd64.AppImage) |
 
 Or browse every version on the [Releases](../../releases) page.
 
-## macOS — opening the first time
-
-The build is ad-hoc signed (no paid Apple Developer cert yet), so macOS
-Gatekeeper flags it. Two ways past it:
-
-1. **Right-click** the app in Applications → **Open** → **Open**.
-2. If it says the app is *"damaged"* or still won't open, clear the quarantine
-   attribute in Terminal, then open normally:
-
-   ```sh
-   xattr -cr "/Applications/No Rush.app"
-   ```
+macOS builds are signed and notarized — download, open, done.
 
 ## Notes
 
