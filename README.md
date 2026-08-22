@@ -28,6 +28,7 @@ Always the latest build:
 | **macOS** (Intel & Apple silicon) | [`no-rush_universal.dmg`](../../releases/latest/download/no-rush_universal.dmg) |
 | **Windows** (64-bit) | [`no-rush_x64-setup.exe`](../../releases/latest/download/no-rush_x64-setup.exe) |
 | **Linux** (x86_64) | [`no-rush_amd64.AppImage`](../../releases/latest/download/no-rush_amd64.AppImage) |
+| **iPhone & iPad** | [App Store](https://apps.apple.com/app/id6796154195) |
 
 Or browse every version on the [Releases](../../releases) page.
 
