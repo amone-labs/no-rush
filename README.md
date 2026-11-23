@@ -1,23 +1,27 @@
-<h1 align="center">No Rush</h1>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/monkey-contour-dark.svg" />
-    <img src="assets/monkey-contour-light.svg" width="240" alt="Hear-no-evil carved monkey, rendered as topographic contour lines — the No Rush mark" />
+    <source media="(max-width: 600px)" srcset="assets/hero-narrow.png" />
+    <img src="assets/hero.png" width="100%" alt="A black hole drawn in grey particles" />
   </picture>
 </p>
 
-<p align="center">A real place, on your desk.</p>
+<h1 align="center">No Rush</h1>
 
----
+<h3 align="center">Rest a while on Mars.</h3>
 
-No Rush plays pure sounds of nature, crafted into places — a redwood forest,
-a black-sand coast, a lava forest at dawn — that you can stay in while you
-work, rest, or sleep. Or pick a state (Focus, Rest, Sleep, Meditation) and
-the place shapes itself around it.
+<p align="center">
+  No Rush plays places no one has been, and places on Earth,
+  to stay in for a while: to rest, sleep, or work.
+</p>
 
-It lives in your menubar and keeps playing in the background; close the window
-and the sound stays with you.
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/places-seven-narrow.png" />
+    <img src="assets/places-seven.png" width="100%" alt="Seven places in grey: Under the rock at Jezero on Mars, Under the ice at Conamara on Europa, Adrift in the clouds of Venus, Beside the Great Red Spot on Jupiter, Jurassic night at Daohugou, Kraken shore at Bayta Fretum on Titan, and Rhynie hot springs" />
+  </picture>
+</p>
 
 ## Download
 
@@ -25,16 +29,15 @@ Always the latest build:
 
 | Platform | Download |
 | --- | --- |
-| **macOS** (Intel & Apple silicon) | [`no-rush_universal.dmg`](../../releases/latest/download/no-rush_universal.dmg) |
-| **Windows** (64-bit) | [`no-rush_x64-setup.exe`](../../releases/latest/download/no-rush_x64-setup.exe) |
-| **Linux** (x86_64) | [`no-rush_amd64.AppImage`](../../releases/latest/download/no-rush_amd64.AppImage) |
+| **macOS** (Intel & Apple silicon) | [Download .dmg](../../releases/latest/download/no-rush_universal.dmg) |
+| **Windows** (64-bit) | [Download .exe](../../releases/latest/download/no-rush_x64-setup.exe) |
+| **Linux** (x86_64) | [Download .AppImage](../../releases/latest/download/no-rush_amd64.AppImage) |
 | **iPhone & iPad** | [App Store](https://apps.apple.com/app/id6796154195) |
 
-Or browse every version on the [Releases](../../releases) page.
-
-macOS builds are signed and notarized — download, open, done.
+Every version and its notes are on the [Releases](../../releases) page.
+macOS builds are signed and notarized. You can also listen in the browser at [no-rush.app](https://no-rush.app).
 
 ## Notes
 
-- This repository hosts the desktop downloads. The application source is private.
+- This repository hosts the downloads and release notes. The app's source is private.
 - Found a bug or have an idea? Open an [issue](../../issues/new).
