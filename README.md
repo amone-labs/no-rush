@@ -34,6 +34,12 @@ Always the latest build:
 | **Linux** (x86_64) | [Download .AppImage](../../releases/latest/download/no-rush_amd64.AppImage) |
 | **iPhone & iPad** | [App Store](https://apps.apple.com/app/id6796154195) |
 
+Or with Homebrew:
+
+```
+brew tap amone-labs/no-rush https://github.com/amone-labs/no-rush && brew install --cask amone-labs/no-rush/no-rush
+```
+
 Every version and its notes are on the [Releases](../../releases) page.
 macOS builds are signed and notarized. You can also listen in the browser at [no-rush.app](https://no-rush.app).
 
